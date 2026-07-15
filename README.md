@@ -1,4 +1,7 @@
 # Olist Brazilian E-Commerce — SQL Analysis
+![Delivery performance by seller](images/insight1_delivery.png)
+![Repeat purchase rate vs benchmark](images/insight2_repeat.png)
+![Concentration risk — top 3 sellers](images/insight3_concentration.png)
 
 End-to-end SQL analysis of the Olist Brazilian E-Commerce dataset (100K+ orders across 9 relational tables), uncovering seller performance, customer retention, and concentration-risk insights — each ending in a concrete business recommendation.
 
